@@ -1,5 +1,7 @@
 # Amazon SES email events' DB
 
+[Original project at AWS Samples](https://github.com/aws-samples/communication-developer-services-reference-architectures/tree/master/cloudformation/SES_Event_DB)
+
 ## Description
 
 This solution is relevant for anyone planning to or already sending emails using Amazon SES. It enables you to store email events in Amazon S3 and perform SQL queries using Amazon Athena.
